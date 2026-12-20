@@ -1,14 +1,17 @@
 # Higor Cazuza
 
-Software engineer focused on Java backend systems and the infrastructure that runs them.
+Mercado de energia, preço e risco, com dado público e a conta à mostra.
 
-I build and maintain [Asymptora](https://github.com/asymptora), a software engineering lab where I develop backend systems in Java and operate the infrastructure that supports them, alongside the broader practice of software design, architecture, and engineering.
+Interesses de pesquisa: formação do preço de curto prazo (PLD), hidrologia e clima como risco de preço, risco de contratos e de contraparte, séries temporais aplicadas ao setor elétrico.
 
-My work is documented through code, decisions, experiments, and the evolution of the systems I build.
+Escrevo na [Asymptora](https://www.asymptora.com), pesquisa independente sobre o setor elétrico brasileiro, lida na fonte primária.
 
-## Projects
-* [Asymptora](https://github.com/asymptora)
-* [infra](https://github.com/asymptora/infra)
-* [katas-java](https://github.com/higorcazuza81/katas-java)
+## Onde está o trabalho
 
-The work speaks for itself.
+- [Perfil e escritos no site](https://www.asymptora.com/higor)
+- [Substack](https://asymptora.substack.com)
+- [asymptora/dados](https://github.com/asymptora/dados): coletores e séries de dados públicos do ONS, da CCEE e da ANEEL
+
+## Contato
+
+[higor@asymptora.com](mailto:higor@asymptora.com)
