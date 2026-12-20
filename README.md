@@ -1,17 +1,19 @@
 # Higor Cazuza
 
-Mercado de energia, preço e risco, com dado público e a conta à mostra.
+Analista de dados. Python, R, estatística e matemática aplicadas ao mercado de energia, com dado público e a conta à mostra.
 
-Interesses de pesquisa: formação do preço de curto prazo (PLD), hidrologia e clima como risco de preço, risco de contratos e de contraparte, séries temporais aplicadas ao setor elétrico.
+## O que faço
 
-Escrevo na [Asymptora](https://www.asymptora.com), pesquisa independente sobre o setor elétrico brasileiro, lida na fonte primária.
+- **Análise e modelagem:** estatística, séries temporais e matemática aplicada, sempre com o método e o dado à mostra.
+- **Ferramentas:** Python e R.
+- **Domínio:** setor elétrico brasileiro. Formação do preço de curto prazo (PLD), hidrologia e clima como risco de preço, risco de contratos e de contraparte.
 
-## Onde está o trabalho
+## Trabalho público
 
-- [Perfil e escritos no site](https://www.asymptora.com/higor)
-- [Substack](https://asymptora.substack.com)
-- [asymptora/dados](https://github.com/asymptora/dados): coletores e séries de dados públicos do ONS, da CCEE e da ANEEL
+- [asymptora/dados](https://github.com/asymptora/dados): coletores em Python, séries públicas do ONS, da CCEE e da ANEEL, validação de esquema, testes, fonte e licença por série.
+- [Asymptora](https://www.asymptora.com): pesquisa independente sobre o setor elétrico brasileiro. [Meu perfil e escritos](https://www.asymptora.com/higor).
+- [Substack](https://asymptora.substack.com): ensaios.
 
 ## Contato
 
-[higor@asymptora.com](mailto:higor@asymptora.com)
+[higor@asymptora.com](mailto:higor@asymptora.com) | [LinkedIn](https://www.linkedin.com/in/higorcazuza)
